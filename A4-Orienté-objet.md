@@ -1,0 +1,4 @@
+
+Aucun héritage n'est implémenté dans cette application. Cela ne semblait pas utile pour la réalisation de ce projet. Il n'y a pas non plus d'interface implémentée, pour les mêmes raisons.
+
+Il y a cependant une réflexion plus poussée sur le trans-typage de certaines valeurs. En effet, les valeurs récupérées de la base de donnée sont tous de type 'Object'. Une solution aurait été de modifier ces dernières lors de la requête. Un essai implémentation de cette solution à été fait, mais les résultats n'ont jamais été concluants. La meilleure solution était donc de faire du trans-typage, ce qui a posé moins de problèmes, même s'il fallait y penser régulièrement pour avoir un code cohérent. 
