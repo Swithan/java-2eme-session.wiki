@@ -1,0 +1,1 @@
+Le code ne possède finalement aucune collection ou de map. 
