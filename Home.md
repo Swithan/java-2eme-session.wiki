@@ -14,9 +14,9 @@
 
 # B
 
-1. Encapsulation, exceptions et spécifications
+1.Encapsulation, exceptions et spécifications
 
-2. Test unitaires
+2.Test unitaires
 
 3,4. Git et code
 
